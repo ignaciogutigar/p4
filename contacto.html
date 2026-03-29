@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi tienda</title>
+	<link rel="stylesheet" href="stylescarrito.css">
+  </head>
+  <body>
+    <header>
+      <h1>Mi Tienda Online</h1>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="carrito.html">Carrito</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <h2>Formulario de contacto y compra</h2>
+        <p>
+          Completa el siguiente formulario para ponerte en contacto con la tienda
+          o simular la finalización de tu pedido.
+        </p>
+      </section>
+
+      <section>
+        <form>
+          <label for="nombre">Nombre completo:</label>
+          <input type="text" id="nombre" name="nombre" required>
+
+          <label for="correo">Correo electrónico:</label>
+          <input type="email" id="correo" name="correo" required>
+
+          <label for="direccion">Dirección de envío:</label>
+          <input type="text" id="direccion" name="direccion">
+
+          <label for="ciudad">Ciudad:</label>
+          <input type="text" id="ciudad" name="ciudad">
+
+          <label for="cp">Código postal:</label>
+          <input type="text" id="cp" name="cp">
+
+          <label for="comentarios">Observaciones:</label>
+          <textarea id="comentarios" name="comentarios" rows="5"></textarea>
+
+          <button type="submit">Enviar</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
